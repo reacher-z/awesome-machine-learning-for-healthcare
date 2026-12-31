@@ -106,6 +106,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 - [FlexCare: Leveraging Cross-Task Synergy for Flexible Multimodal Healthcare Prediction](https://doi.org/10.1145/3637528.3671974) | KDD' 24
 - [MEDFuse: Multimodal EHR Data Fusion with Masked Lab-Test Modeling and Large Language Models](https://doi.org/10.1145/3627673.3679962) | CIKM' 24
 - [Multimodal Patient Representation Learning with Missing Modalities and Labels](https://openreview.net/forum?id=Je5SHCKpPa) | ICLR' 24
+- [Edge-Enhanced Dilated Residual Attention Network for Multimodal Medical Image Fusion](https://arxiv.org/abs/2411.11799) | arXiv, 2024/11 | [Code](https://github.com/simonZhou86/en_dran)
 
 ## Toward a Natural Language Interface for EHRs
 
